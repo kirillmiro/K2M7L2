@@ -7,6 +7,12 @@ def test_calculate_addition():
 def test_calculate_division():
     assert calculate(8, 2, '/') == 4
 
+def test_calculate_subtraction():
+    assert calculate(10, 5, '-') == 5
+
+def test_calculate_multiplication():
+    assert calculate(7, 60, '*') == 420
+
 def test_calculate_unknown_operation():
     assert calculate(5, 5, 'unknown') == "Неизвестная операция."
 
